@@ -11,3 +11,10 @@ This folder contains the Principal Component Analysis (PCA) work performed on th
 - Generated PCA-transformed training and testing datasets.
 - Visualized data using the first two principal components.
 - Compared alternative feature scaling approaches.
+
+- ## Outputs
+- PCA_Analysis.ipynb
+- train_pca.csv
+- test_pca.csv
+- pca_model.joblib
+- explained_variance.csv
